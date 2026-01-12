@@ -1,0 +1,47 @@
+@media (min-width: 1200px) {
+    #main-wrapper[data-layout=vertical][data-header-position=fixed] .app-header {
+        /* width: calc(100% - 270px); */
+        width: 100%!important;
+    }
+}
+
+.app-header {
+    position: relative;
+    z-index: 50;
+    width: 100%;
+    background: var(--bs-body-bg);
+    padding: 0 10px;
+    top: 0px;
+}
+
+@media (min-width: 1200px) {
+    .d-xl-none {
+        display: block !important;
+    }
+
+}
+
+.app-header .navbar .navbar-nav .nav-item .nav-link {
+    margin-left: 80px;
+}
+
+/* For Chrome, Edge, and Safari */
+::-webkit-scrollbar {
+  width: 6px;   /* slim width */
+  height: 6px;  /* slim height for horizontal scrollbar */
+}
+
+::-webkit-scrollbar-thumb {
+  background-color: #2196f3;  /* blue thumb */
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-track {
+  background: #e0e0e0;  /* light grey track */
+}
+
+/* For Firefox */
+* {
+  scrollbar-width: thin;         /* slim */
+  scrollbar-color: #2196f3 #e0e0e0; /* thumb color | track color */
+}

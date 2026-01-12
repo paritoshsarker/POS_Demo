@@ -1,0 +1,45 @@
+.receipt {
+  width: 280px; /* 80mm thermal paper */
+  font-family: monospace;
+  border: 1px solid #000;
+  padding: 10px;
+  margin: 10px auto;
+}
+
+.receipt-header,
+.receipt-body,
+.receipt-footer {
+  text-align: center;
+}
+
+.receipt table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.receipt table th,
+.receipt table td {
+  text-align: left;
+  padding: 2px;
+  font-size: 12px;
+}
+
+.receipt table th {
+  border-bottom: 1px dashed #000;
+}
+
+.receipt hr {
+  border: 0;
+  border-top: 1px dashed #000;
+  margin: 5px 0;
+}
+
+.totals p,
+.payment p {
+  text-align: right;
+  margin: 2px 0;
+}
+
+.receipt-footer p {
+  font-size: 12px;
+}

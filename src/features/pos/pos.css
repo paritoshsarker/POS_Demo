@@ -1,0 +1,64 @@
+.container-pos {
+    height: 100vh;
+    position: fixed;
+    margin: 10px;
+    /* margin-top: 45px; */
+}
+
+.main-container {
+    height: 100vh;
+    padding-top: 10px;
+}
+
+.product-grid {
+    height: calc(100vh - 200px);
+    overflow-y: auto;
+}
+
+.cart-container {
+    height: calc(100vh - 180px);
+    display: flex;
+    flex-direction: column;
+}
+
+.cart-items {
+    flex-grow: 1;
+    overflow-y: auto;
+    max-height: 40vh;
+}
+
+.cart-summary {
+    border-top: 2px dashed #dee2e6;
+    padding-top: 15px;
+    font-size: medium;
+}
+
+.product-card {
+    transition: all 0.2s ease;
+}
+
+.product-card:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+}
+
+.cart-item {
+    border-left: 3px solid #0d6efd;
+}
+
+.header {
+    background: linear-gradient(135deg, #0d6efd 0%, #0a58ca 100%);
+    margin: -20px 0 20px 0;
+    padding: 15px 0;
+}
+
+@media (max-width: 992px) {
+    .main-container {
+        height: auto;
+        min-height: 100vh;
+    }
+}
+
+.css-28116y-MuiAutocomplete-root .MuiOutlinedInput-root .MuiAutocomplete-input {
+    padding: 0px 5px 0px 5px!important;
+}
